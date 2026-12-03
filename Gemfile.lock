@@ -77,7 +77,7 @@ GEM
       uri (>= 0.13.1)
     acts_as_list (1.0.3)
       activerecord (>= 4.2)
-    addressable (2.9.0)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     awesome_print (1.9.2)
     base64 (0.3.0)
@@ -180,6 +180,7 @@ GEM
     mime-types-data (3.2021.0901)
     mini_magick (4.10.1)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (5.27.0)
     net-imap (0.6.6)
       date
@@ -192,6 +193,9 @@ GEM
       net-protocol
     netrc (0.11.0)
     nio4r (2.7.5)
+    nokogiri (1.19.4)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.4-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.4-x86_64-linux-gnu)
@@ -206,7 +210,7 @@ GEM
     psych (5.3.1)
       date
       stringio
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     puma (7.2.1)
       nio4r (~> 2.0)
     qiniu (6.9.1)
